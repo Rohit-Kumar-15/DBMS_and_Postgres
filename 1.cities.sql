@@ -28,6 +28,8 @@ SELECT name || country FROM cities;
 SELECT name || ', ' || country  as location FROM cities;
 SELECT CONCAT(name, ', ', country)  as location FROM cities;
 SELECT CONCAT(UPPER(name), ', ', UPPER(country))  as location FROM cities;
+
+
 -- w h e r e     c l a u s e
 
 SELECT name, area FROM cities WHERE area>4000;
