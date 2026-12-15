@@ -1,7 +1,7 @@
 CREATE TABLE photos (
   id SERIAL PRIMARY KEY,
   url VARCHAR(200),
-  user_id INTEGER REFERENCES users(id)            -- for deletion constraints for a frogien key make changes here
+  user_id INTEGER REFERENCES users(id)            -- for deletion constraints for a forgien key make changes here
 );
 
 INSERT INTO photos (url, user_id)
@@ -26,7 +26,7 @@ JOIN users ON users.id = photos.user_id;
 DELETE FROM users
 WHERE id = 1;                                     --restrict us from deleting values since it is being refferenced in another table
 
--- if we try to delet datae from a table which is being refferenced 5 things can happen:
+-- if we try to delete data from a table which is being refferenced 5 things can happen:
 --1. on delete restrict
 --2. on delete no action
 --3. on delete cascade

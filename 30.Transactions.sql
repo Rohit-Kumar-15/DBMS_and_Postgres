@@ -4,3 +4,6 @@
 
 --open a transaction
 BEGIN;
+
+--end a transaction
+END;
